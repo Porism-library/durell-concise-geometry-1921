@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Clement V. Durell, A concise geometry, London, G. Bell and Sons, 1921. -->
+<!-- Catalog record: books/durell-concise-geometry-1921.yml.  Scan: internet-archive concisegeometry032982mbp. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-durell-concise-geometry-1921">
+        <title>A concise geometry</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Preface, printed pages v-vi -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Riders on Book I -->
+        <part xml:id="riders-book-1">
+            <title>Riders on Book I</title>
+            <!-- Original: Angles at a point, printed pages 1-4 -->
+            <xi:include href="entries/ch1.ptx"/>
+            <!-- Original: Angles and parallel lines, printed pages 5-8 -->
+            <xi:include href="entries/ch2.ptx"/>
+            <!-- Original: Angles of a triangle and other rectilineal figures, printed pages 9-14 -->
+            <xi:include href="entries/ch3.ptx"/>
+            <!-- Original: Isosceles triangles and congruent triangles (first section), printed pages 15-20 -->
+            <xi:include href="entries/ch4.ptx"/>
+            <!-- Original: Congruent triangles (second section), parallelograms, squares, etc., printed pages 21-24 -->
+            <xi:include href="entries/ch5.ptx"/>
+        </part>
+        <!-- Original: Riders on Book II -->
+        <part xml:id="riders-book-2">
+            <title>Riders on Book II</title>
+            <!-- Original: Areas, printed pages 25-36 -->
+            <xi:include href="entries/ch6.ptx"/>
+            <!-- Original: Pythagoras' theorem, printed pages 37-42 -->
+            <xi:include href="entries/ch7.ptx"/>
+            <!-- Original: Extensions of Pythagoras' theorem, printed pages 43-45 -->
+            <xi:include href="entries/ch8.ptx"/>
+            <!-- Original: Relations between segments of a straight line, printed pages 46-47 -->
+            <xi:include href="entries/ch9.ptx"/>
+            <!-- Original: Inequalities, printed pages 48-50 -->
+            <xi:include href="entries/ch10.ptx"/>
+            <!-- Original: The intercept theorem, printed pages 51-55 -->
+            <xi:include href="entries/ch11.ptx"/>
+        </part>
+        <!-- Original: Riders on Book III -->
+        <part xml:id="riders-book-3">
+            <title>Riders on Book III</title>
+            <!-- Original: Symmetrical properties of a circle, printed pages 56-59 -->
+            <xi:include href="entries/ch12.ptx"/>
+            <!-- Original: Angle properties of a circle (1), printed pages 60-66 -->
+            <xi:include href="entries/ch13.ptx"/>
+            <!-- Original: Angle properties of a circle (2), printed pages 67-70 -->
+            <xi:include href="entries/ch14.ptx"/>
+            <!-- Original: Properties of equal arcs and equal circles, printed pages 71-75 -->
+            <xi:include href="entries/ch15.ptx"/>
+            <!-- Original: Lengths of tangents and contact of circles, printed pages 76-81 -->
+            <xi:include href="entries/ch16.ptx"/>
+            <!-- Original: Converse properties, printed pages 82-85 -->
+            <xi:include href="entries/ch17.ptx"/>
+            <!-- Original: Mensuration, printed pages 86-92 -->
+            <xi:include href="entries/ch18.ptx"/>
+            <!-- Original: Loci, printed pages 93-96 -->
+            <xi:include href="entries/ch19.ptx"/>
+            <!-- Original: The triangle: concurrency properties, printed pages 97-103 -->
+            <xi:include href="entries/ch20.ptx"/>
+        </part>
+        <!-- Original: Riders on Book IV -->
+        <part xml:id="riders-book-4">
+            <title>Riders on Book IV</title>
+            <!-- Original: Proportion, printed pages 105-110 -->
+            <xi:include href="entries/ch21.ptx"/>
+            <!-- Original: Similar triangles, printed pages 111-119 -->
+            <xi:include href="entries/ch22.ptx"/>
+            <!-- Original: Rectangle properties of a circle, printed pages 120-125 -->
+            <xi:include href="entries/ch23.ptx"/>
+            <!-- Original: Areas and volumes, printed pages 126-130 -->
+            <xi:include href="entries/ch24.ptx"/>
+            <!-- Original: The bisector of the vertical angle of a triangle, printed pages 131-134 -->
+            <xi:include href="entries/ch25.ptx"/>
+        </part>
+        <!-- Original: Examples on the constructions of Book I -->
+        <part xml:id="constructions-book-1">
+            <title>Examples on the constructions of Book I</title>
+            <!-- Original: Use of instruments, printed pages 135-144 -->
+            <xi:include href="entries/ch26.ptx"/>
+            <!-- Original: Drawing to scale, printed pages 145-147 -->
+            <xi:include href="entries/ch27.ptx"/>
+            <!-- Original: Miscellaneous constructions—I, printed pages 148-149 -->
+            <xi:include href="entries/ch28.ptx"/>
+            <!-- Original: Construction of triangles, parallelograms, etc., printed pages 150-152 -->
+            <xi:include href="entries/ch29.ptx"/>
+            <!-- Original: Miscellaneous constructions—II, printed pages 153-154 -->
+            <xi:include href="entries/ch30.ptx"/>
+        </part>
+        <!-- Original: Examples on the constructions of Book II -->
+        <part xml:id="constructions-book-2">
+            <title>Examples on the constructions of Book II</title>
+            <!-- Original: Areas, printed pages 155-158 -->
+            <xi:include href="entries/ch31.ptx"/>
+            <!-- Original: Subdivision of a line, printed pages 158-159 -->
+            <xi:include href="entries/ch32.ptx"/>
+        </part>
+        <!-- Original: Examples on the constructions of Book III -->
+        <part xml:id="constructions-book-3">
+            <title>Examples on the constructions of Book III</title>
+            <!-- Original: Construction of circles, etc., printed pages 161-171 -->
+            <xi:include href="entries/ch33.ptx"/>
+            <!-- Original: Miscellaneous constructions—III, printed pages 172-174 -->
+            <xi:include href="entries/ch34.ptx"/>
+        </part>
+        <!-- Original: Examples on the constructions of Book IV -->
+        <part xml:id="constructions-book-4">
+            <title>Examples on the constructions of Book IV</title>
+            <!-- Original: Proportion and similar figures, printed pages 175-178 -->
+            <xi:include href="entries/ch35.ptx"/>
+            <!-- Original: The mean proportional, printed pages 178-180 -->
+            <xi:include href="entries/ch36.ptx"/>
+            <!-- Original: Miscellaneous constructions—IV, printed pages 180 -->
+            <xi:include href="entries/ch37.ptx"/>
+        </part>
+        <!-- Original: Revision papers -->
+        <part xml:id="revision-papers">
+            <title>Revision papers</title>
+            <!-- Original: Book I, printed pages 181-186 -->
+            <xi:include href="entries/ch38.ptx"/>
+            <!-- Original: Books I, II, printed pages 186-192 -->
+            <xi:include href="entries/ch39.ptx"/>
+            <!-- Original: Books I-III, printed pages 192-197 -->
+            <xi:include href="entries/ch40.ptx"/>
+            <!-- Original: Books I-IV, printed pages 197-203 -->
+            <xi:include href="entries/ch41.ptx"/>
+        </part>
+        <!-- Original: Proofs of theorems -->
+        <part xml:id="proofs-of-theorems">
+            <title>Proofs of theorems</title>
+            <!-- Original: Book I, printed pages 204-218 -->
+            <xi:include href="entries/ch42.ptx"/>
+            <!-- Original: Book II, printed pages 218-233 -->
+            <xi:include href="entries/ch43.ptx"/>
+            <!-- Original: Book III, printed pages 234-253 -->
+            <xi:include href="entries/ch44.ptx"/>
+            <!-- Original: Book IV, printed pages 254-265 -->
+            <xi:include href="entries/ch45.ptx"/>
+        </part>
+        <!-- Original: Proofs of construction -->
+        <part xml:id="proofs-of-constructions">
+            <title>Proofs of construction</title>
+            <!-- Original: Constructions for Book I, printed pages 267-275 -->
+            <xi:include href="entries/ch46.ptx"/>
+            <!-- Original: Constructions for Book II, printed pages 276-279 -->
+            <xi:include href="entries/ch47.ptx"/>
+            <!-- Original: Constructions for Book III, printed pages 280-288 -->
+            <xi:include href="entries/ch48.ptx"/>
+            <!-- Original: Constructions for Book IV, printed pages 289-304 -->
+            <xi:include href="entries/ch49.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: Notes, printed pages 305-312 -->
+            <xi:include href="entries/notes.ptx"/>
+            <!-- Original: Glossary and index, printed pages 313-314 -->
+            <xi:include href="entries/index.ptx"/>
+            <!-- Original: Answers, printed pages 315-319 -->
+            <xi:include href="entries/answers.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
