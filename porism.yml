@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: durell-concise-geometry-1921
+scan: {provider: internet-archive, provider_id: "concisegeometry032982mbp", sha256: f7fc26e13db42f47bf3562cb9f47ea5672c797c5b6701ad76f4b4a6f37b9a993}
